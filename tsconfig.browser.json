@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.shared.json",
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": ["es2024", "DOM", "DOM.Iterable"],
+    "module": "preserve",
+    "jsx": "react-jsx",
+
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.browser.tsbuildinfo"
+  },
+  "include": ["src"]
+}

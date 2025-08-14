@@ -1,0 +1,7 @@
+{
+  // Use the pnpm-installed typescript
+  "typescript.tsdk": "./node_modules/typescript/lib",
+  // Prompt users to select the workspace Typescript version
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "typescript.preferences.importModuleSpecifierEnding": "js"
+}
